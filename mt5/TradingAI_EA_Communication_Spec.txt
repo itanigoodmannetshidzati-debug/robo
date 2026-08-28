@@ -1,0 +1,6 @@
+MT5 EA communication contract:
+GET/POST over HTTPS.
+Use Authorization: Bearer <device/license token>.
+Expose account balance/equity, positions, signal votes and robot status.
+Accept START, STOP and CLOSE_ALL commands.
+Keep the OpenAI API key on the backend, never in the APK or EA.
